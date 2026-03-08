@@ -1,0 +1,11 @@
+{
+    "rules": {
+        "drivers": {
+            ".read": true,
+            "$uid": {
+                ".write": "auth != null && auth.uid === $uid && auth.token.email_verified === true",
+                ".validate": "newData.hasChildren(['lat', 'lng', 'timestamp'])"
+            }
+        }
+    }
+}
